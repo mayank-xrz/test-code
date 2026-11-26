@@ -1,0 +1,6 @@
+id,finding,mechanism,expected,audit_event,test,status
+F-019,protected_read proof must bind challenge,ML-KEM-768 + HMAC-SHA-256,Rejected on mismatch,protected_read_ok,tests/attack/test_track4_integration.py::test_protected_read_proof_binds_challenge,CLOSED
+F-020,protected_read must deny after revoke,Access policy,Rejected,protected_read_denied,tests/attack/test_track4_integration.py::test_protected_read_denies_after_revoke,CLOSED
+F-021,Unapproved role change must be flagged,Detection engine,Alert emitted,detection_alert,tests/attack/test_track4_integration.py::test_detection_flags_unapproved_role_change,CLOSED
+F-022,Lateral movement across services must be flagged,Detection engine,Alert emitted,detection_alert,tests/attack/test_track4_integration.py::test_detection_flags_lateral_movement,CLOSED
+F-023,Replayed event stream must be flagged,Detection engine,Alert emitted,detection_alert,tests/attack/test_track4_integration.py::test_detection_flags_replay,CLOSED
